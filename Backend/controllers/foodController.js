@@ -1,4 +1,4 @@
-import foodModel from "../models/foodmodel.js";
+import foodModel from "../models/foodModel.js";
 import fs from 'fs' //this is file system pre-built in node.js.
 
 // add food-item.
