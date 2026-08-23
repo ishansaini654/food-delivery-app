@@ -32,7 +32,7 @@ const MyOrders = () => {
         if (token) { 
             fetchOrders()
         }
-    }, [token]) // depemdemcy array- []
+    }, [token]) // depemdency array- []
 
     return (
         <div className="my-orders">
@@ -65,3 +65,5 @@ const MyOrders = () => {
 }
 
 export default MyOrders
+
+

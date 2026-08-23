@@ -9,6 +9,7 @@ export default deleteFood;
 // after whole project done/ work on repository and service part of the project which is now mixed in controller.Currently used in industies.
 
 // using delete request-: params in postman is used.where id will pass in url.
+
 //using post request to delete id -: body in postman in used where id is passed in {}.
 
 // axios is used to call any api from frontend.downloaded for admin-panel.

@@ -9,7 +9,7 @@
     font-weight:500;
 }
 .explore-menu-text {
-  max-width: 600px;   /* keeps text readable */
+  max-width: 1000px;   /* keeps text readable */
   color: #555;
   line-height: 1.6;
 }
