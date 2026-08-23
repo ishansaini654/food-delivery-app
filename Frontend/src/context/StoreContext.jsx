@@ -9,7 +9,7 @@ const StoreContextProvider = (props) => {
     const [food_list, setFoodList] = useState([]);
     const [token, setToken] = useState("");
 
-    const url = 'http://localhost:4000';
+const url = "https://food-delivery-app-dkph.onrender.com";
 
     // ✅ ADD TO CART (FIXED)
     const addToCart = async (itemId) => {
